@@ -8,7 +8,7 @@ More about me, and the essays, at [josedv82.github.io](https://josedv82.github.i
 
 These repos connect to each other. One package does the maths, an API serves it, and one app sits on top.
 
-* [NBA Schedule Density](https://josedv82.github.io/NBA-Game-Density-App/web/) ([repo](https://github.com/josedv82/NBA-Game-Density-App)): the one app. How dense a team's schedule gets, opponent comparison, players and injury listings, Team Next stretch (the old Road Trip Report) and Win chance for each team's next game. The old Road Trip Report and prediction sites forward into it.
+* [NBA Schedule Density](https://josedv82.github.io/NBA-Game-Density-App/web/) ([repo](https://github.com/josedv82/NBA-Game-Density-App)): the one app. How dense a team's schedule gets, opponent comparison, players and injury listings, Team, Next stretch and Win chance for each team's next game.
 * [airball](https://github.com/josedv82/airball): the R package underneath. Travel, time zones, rest, density and injury listings for every NBA team and player, one row per team-game.
 * [airball_api](https://github.com/josedv82/airball_api) ([live API](https://airball-api.onrender.com/v1/health)): the same numbers over HTTP as JSON, for people who do not run R.
 * [NBA Schedule XGBoost Classifier](https://github.com/josedv82/NBA_Schedule_XGBoost_Classifier) ([repo](https://github.com/josedv82/NBA_Schedule_XGBoost_Classifier)): the win-chance model behind the app. How much can the schedule explain about who wins? On its own, barely more than a coin flip. Team strength does most of the work, and who is unavailable adds a real improvement.
