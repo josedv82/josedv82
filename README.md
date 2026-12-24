@@ -1,7 +1,5 @@
 ### Jose Fernandez
 
-VP, Performance and Technology at Blue Crow Sports Group. Previously Head of Sport Science for the Houston Astros.
-
 I work on performance systems: how coaching, data and operations fit together so staff can make better decisions. Most of the public code here is side work, separate from my job. A lot of it is about the NBA schedule, because it is a clean public example of a hard problem: travel, rest and fixture density, and what they do to teams and players.
 
 More about me, and the essays, at [josedv82.github.io](https://josedv82.github.io/).
