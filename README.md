@@ -18,13 +18,6 @@ These repos connect to each other. One package does the maths, an API serves it,
 
 * [matuR](https://github.com/josedv82/matuR): calculate and plot athlete maturation and bio-banding metrics. On CRAN.
 * [bdgramR](https://github.com/josedv82/bdgramR): human body diagram coordinates and ggplot2 extensions in R, for reporting things like soreness or activation by muscle group.
-* [public_sport_science_datasets](https://github.com/josedv82/public_sport_science_datasets): a compilation of publicly available datasets for sport science projects.
-* [shinyAMS-resources](https://github.com/josedv82/shinyAMS-resources): resources for sport scientists building athlete management tools in Shiny.
-
-#### Older apps
-
-* [NBA EPV Dashboard](https://josedv.shinyapps.io/EPV_NBA_Dashboard/) ([repo](https://github.com/josedv82/EPV_NBA_Dashboard)): a conceptual dashboard for Expected Possession Value in basketball, laid out like a stock trading app.
-* [Basketball Event Tracker](https://josedv.shinyapps.io/bball_event_tracker/) ([repo](https://github.com/josedv82/basketball_event_tracker)): plot basketball events on a court and export the dataset with coordinates.
 
 
 #### Research Collaborations
