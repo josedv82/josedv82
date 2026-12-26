@@ -2,7 +2,6 @@
 
 I work on performance systems: how coaching, data and operations fit together so staff can make better decisions. Most of the public code here is side work, separate from my job. A lot of it is about the NBA schedule, because it is a clean public example of a hard problem: travel, rest and fixture density, and what they do to teams and players.
 
-More about me, and the essays, at [josedv82.github.io](https://josedv82.github.io/).
 
 #### NBA schedule suite
 
@@ -14,7 +13,6 @@ These repos connect to each other. One package does the maths, an API serves it,
 * [NBA Schedule XGBoost Classifier](https://github.com/josedv82/NBA_Schedule_XGBoost_Classifier) ([repo](https://github.com/josedv82/NBA_Schedule_XGBoost_Classifier)): the win-chance model behind the app. How much can the schedule explain about who wins? On its own, barely more than a coin flip. Team strength does most of the work, and who is unavailable adds a real improvement.
 * [nba_schedule_meta_display](https://github.com/josedv82/nba_schedule_meta_display): the same schedule metrics in a small display format for Meta glasses.
 
-On X: [@the_hidden_game](https://x.com/the_hidden_game).
 
 #### Other R packages and resources
 
@@ -28,9 +26,9 @@ On X: [@the_hidden_game](https://x.com/the_hidden_game).
 * [NBA EPV Dashboard](https://josedv.shinyapps.io/EPV_NBA_Dashboard/) ([repo](https://github.com/josedv82/EPV_NBA_Dashboard)): a conceptual dashboard for Expected Possession Value in basketball, laid out like a stock trading app.
 * [Basketball Event Tracker](https://josedv.shinyapps.io/bball_event_tracker/) ([repo](https://github.com/josedv82/basketball_event_tracker)): plot basketball events on a court and export the dataset with coordinates.
 
-<details>
-  <summary><strong>Research</strong></summary>
-<p>
+
+#### Research Collaborations
+
 
 * Martinez J., Subirana I., **Fernández J.**, Cortés J., Silva R. M., Casals M. (2025). `R Shiny Web Applications in the Sports Field: A Scoping Review.` Statistica & Applicazione. [Link](https://www.vitaepensiero.it/scheda-articolo_digital/marti-casals-jordi-cortes-jose-fernandez/r-shiny-web-applications-in-the-sports-fielda-scoping-review-999999_000055-399683.html)
 
