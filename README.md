@@ -11,7 +11,7 @@ These repos connect to each other. One package does the maths, an API serves it,
 * [airball](https://github.com/josedv82/airball): the R package underneath. Travel, time zones, rest, density and injury listings for every NBA team and player, one row per team-game.
 * [airball_api](https://github.com/josedv82/airball_api) ([live API](https://airball-api.onrender.com/v1/health)): the same numbers over HTTP as JSON, for people who do not run R.
 * [NBA Schedule XGBoost Classifier](https://github.com/josedv82/NBA_Schedule_XGBoost_Classifier) ([repo](https://github.com/josedv82/NBA_Schedule_XGBoost_Classifier)): the win-chance model behind the app. How much can the schedule explain about who wins? On its own, barely more than a coin flip. Team strength does most of the work, and who is unavailable adds a real improvement.
-* [The impact of Back-to-Backs in the NBA](https://josedv82.github.io/NBA-Back-To-Back-Impact/) ([repo](https://github.com/josedv82/NBA-Back-To-Back-Impact): https://github.com/josedv82/NBA-Back-To-Back-Impact
+* [The impact of Back-to-Backs in the NBA](https://josedv82.github.io/NBA-Back-To-Back-Impact/) ([repo](https://github.com/josedv82/NBA-Back-To-Back-Impact):Scrolly app that explains the results of an analysis over more than 9k games looking at the impact of back-to-backs on NBA games outcomes and injury risks.
 * [nba_schedule_meta_display](https://github.com/josedv82/nba_schedule_meta_display): the same schedule metrics in a small display format for Meta glasses.
 
 
