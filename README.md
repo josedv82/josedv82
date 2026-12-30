@@ -1,12 +1,12 @@
 ### Jose Fernandez
 
-I work on performance systems: how coaching, data and operations fit together so staff can make better decisions. Most of the public code here is side work, separate from my job. A lot of it is about the NBA schedule, because it is a clean public example of a hard problem: travel, rest and fixture density, and what they do to teams and players.
+Most of the public code here is side work, separate from my job. A lot of it is about the NBA schedule, because it is a clean public example of a hard problem: travel, rest and fixture density and how it can affect teams and players.
 
 Start here: [NBA Schedule Density](https://josedv82.github.io/NBA-Game-Density-App/web/), the app, or [What is the impact of a Back-to-Back in the next game in the NBA?](https://josedv82.github.io/NBA-Back-To-Back-Impact/), the story version. You can also follow the work on X at [@the_hidden_game](https://x.com/the_hidden_game).
 
 #### NBA schedule suite
 
-These repos connect to each other. One package does the maths, an API serves it, and one app sits on top.
+These repos connect to each other. One package does the maths, an API serves it, and the app sits on top. The idea is to show and example of data sourcing and cleaning, serving it through an API, analysis and visualization and now also, consume it through AI, or even alternative devices like the Ray-Ban Meta glasses.
 
 * [NBA Schedule Density](https://josedv82.github.io/NBA-Game-Density-App/web/) ([repo](https://github.com/josedv82/NBA-Game-Density-App)): the one app. How dense a team's schedule gets, opponent comparison, players and injury listings, Team, Next stretch, Tired and Fresh tags, Schedule luck, Just back and Win chance for each team's next game.
 * [What is the impact of a Back-to-Back in the next game in the NBA?](https://josedv82.github.io/NBA-Back-To-Back-Impact/) ([repo](https://github.com/josedv82/NBA-Back-To-Back-Impact)): a scrolling story that explains the results of an analysis over more than 9,000 games, looking at what back-to-backs do to game outcomes and injury risk.
