@@ -1,8 +1,6 @@
 # Jose Fernandez
 
-I build things with sports data. A lot of it is about the NBA schedule, because it is a clean public example of a hard problem: how travel, rest and busy stretches affect teams and players.
-
-I post about the work on X at [@the_hidden_game](https://x.com/the_hidden_game).
+Here is a glimpse into some of my public work with data. All work here is opensource. If you want to connect, I am on X at [@the_hidden_game](https://x.com/the_hidden_game).
 
 ## Start here
 
@@ -11,19 +9,19 @@ I post about the work on X at [@the_hidden_game](https://x.com/the_hidden_game).
 <td width="50%" valign="top">
 <a href="https://josedv82.github.io/NBA-Game-Density-App/web/"><img src="https://raw.githubusercontent.com/josedv82/NBA-Game-Density-App/HEAD/web/share.PNG" width="100%" alt="NBA Schedule Density: rest, travel and win chance for all 30 teams" /></a>
 <br /><b><a href="https://josedv82.github.io/NBA-Game-Density-App/web/">Open the app</a></b> · <a href="https://github.com/josedv82/NBA-Game-Density-App">code</a>
-<br />See how hard any team's schedule gets, who is out, and who is likely to win the next game.
+<br />See how hard any team's schedule gets, player load and availability and win probability. 
 </td>
 <td width="50%" valign="top">
 <a href="https://josedv82.github.io/NBA-Back-To-Back-Impact/"><img src="images/back-to-back.png" width="100%" alt="What is the impact of a Back-to-Back in the next game in the NBA? Nine seasons of data, 9,792 games" /></a>
 <br /><b><a href="https://josedv82.github.io/NBA-Back-To-Back-Impact/">Read the story</a></b> · <a href="https://github.com/josedv82/NBA-Back-To-Back-Impact">code</a>
-<br />What a back-to-back really costs a team, from more than 9,000 games.
+<br />What a back-to-back costs a team, from more than 9,000 games analysed.
 </td>
 </tr>
 </table>
 
 ## What's underneath
 
-The app and the story run on the same numbers, and you can use them too.
+If you want to create similar apps or analysis, here are the main links for data extraction and my prediction model. 
 
 * [**airball**](https://github.com/josedv82/airball): The R package that does the maths: travel, time zones, rest, density and injuries for every team and player.
 * [**airball_api**](https://github.com/josedv82/airball_api): The same numbers as JSON, if you don't use R.
@@ -31,7 +29,7 @@ The app and the story run on the same numbers, and you can use them too.
 * [**Win-chance model**](https://github.com/josedv82/NBA_Schedule_XGBoost_Classifier): How much does the schedule explain about who wins? On its own, barely more than a coin flip.
 * [**Meta glasses display**](https://github.com/josedv82/nba_schedule_meta_display): Your team's next game, in your glasses.
 
-## Other R packages
+## My other R packages
 
 <table>
 <tr>
