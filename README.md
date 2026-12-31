@@ -21,13 +21,13 @@ Here is a glimpse into some of my public work with data. All work here is openso
 
 ## What's underneath
 
-If you want to create similar apps or analysis, here are the main links for data extraction and my prediction model. 
+If you want to create similar apps or analysis, here are the repos for data extraction and my prediction model. 
 
 * [**airball**](https://github.com/josedv82/airball): The R package that does the maths: travel, time zones, rest, density and injuries for every team and player.
 * [**airball_api**](https://github.com/josedv82/airball_api): The same numbers as JSON, if you don't use R.
 * [**airball-mcp**](https://github.com/josedv82/airball-mcp): Ask Claude or another AI about the schedule. [Set it up](https://airball-mcp.vercel.app/).
-* [**Win-chance model**](https://github.com/josedv82/NBA_Schedule_XGBoost_Classifier): How much does the schedule explain about who wins? On its own, barely more than a coin flip.
-* [**Meta glasses display**](https://github.com/josedv82/nba_schedule_meta_display): Your team's next game, in your glasses.
+* [**Win-chance model**](https://github.com/josedv82/NBA_Schedule_XGBoost_Classifier): How much does the schedule explain about who wins?
+* [**Meta glasses display**](https://github.com/josedv82/nba_schedule_meta_display): Access the same metrics from your Ray-Ban Meta Display glasses.
 
 ## My other R packages
 
