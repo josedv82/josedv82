@@ -1,6 +1,6 @@
 ### Jose Fernandez
 
-Most of the public code here is side work, separate from my job. A lot of it is about the NBA schedule, because it is a clean public example of a hard problem: travel, rest and fixture density and how it can affect teams and players.
+A lot of it is about the NBA schedule, because it is a clean public example of a hard problem: travel, rest and fixture density and how it can affect teams and players.
 
 Start here: [NBA Schedule Density](https://josedv82.github.io/NBA-Game-Density-App/web/), the app, or [What is the impact of a Back-to-Back in the next game in the NBA?](https://josedv82.github.io/NBA-Back-To-Back-Impact/), the story version. You can also follow the work on X at [@the_hidden_game](https://x.com/the_hidden_game).
 
