@@ -14,7 +14,7 @@ I post about the work on X at [@the_hidden_game](https://x.com/the_hidden_game).
 <br />See how hard any team's schedule gets, who is out, and who is likely to win the next game.
 </td>
 <td width="50%" valign="top">
-<a href="https://josedv82.github.io/NBA-Back-To-Back-Impact/"><img src="https://raw.githubusercontent.com/josedv82/NBA-Back-To-Back-Impact/HEAD/page/share.JPG" width="100%" alt="Was it tired legs? Detroit lost by 27, the night after another game. How much of that was the back-to-back?" /></a>
+<a href="https://josedv82.github.io/NBA-Back-To-Back-Impact/"><img src="images/back-to-back.png" width="100%" alt="What is the impact of a Back-to-Back in the next game in the NBA? Nine seasons of data, 9,792 games" /></a>
 <br /><b><a href="https://josedv82.github.io/NBA-Back-To-Back-Impact/">Read the story</a></b> · <a href="https://github.com/josedv82/NBA-Back-To-Back-Impact">code</a>
 <br />What a back-to-back really costs a team, from more than 9,000 games.
 </td>
@@ -36,7 +36,7 @@ The app and the story run on the same numbers, and you can use them too.
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/josedv82/matuR"><img src="https://raw.githubusercontent.com/josedv82/matuR/HEAD/man/images/banner.png" width="100%" alt="matuR: athlete maturation and biobanding in R" /></a>
+<a href="https://github.com/josedv82/matuR"><img src="images/matur.png" width="100%" alt="matuR: athlete maturation and biobanding in R" /></a>
 <br /><b><a href="https://github.com/josedv82/matuR">matuR</a></b>: athlete maturation and bio-banding. On CRAN.
 </td>
 <td width="50%" valign="top">
